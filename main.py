@@ -9,7 +9,7 @@ def initialize_board():
     ["wP", "wP", "wP", "wP", "wP", "wP", "wP", "wP"], # Row 6 (Rank 2)
     ["wR", "wN", "wB", "wQ", "wK", "wB", "wN", "wR"]  # Row 7 (Rank 1)
 ]
-    
+
     return board
 
 def display_board(board):
@@ -19,7 +19,7 @@ def display_board(board):
     print("To move a piece you must specifiy the color, (b or w) ")
     move = input("What would you like to move ")
 
-    return start, end,player
+    return start,end,player
 
 def is_valid_move(board, start, end, player):
 
@@ -31,4 +31,4 @@ def main():
     display_board(b)
 
 
-main()
+initialize_board()
